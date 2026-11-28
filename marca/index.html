@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Marca — Marlont</title>
+<meta name="description" content="La marca de Marlont: lo que ya está hecho y lo que falta.">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--fondo:#1C1C1E;--morado:#6A00FF;--violeta:#1E0B45;--lima:#95FF00;--gris:#86868B;--blanco:#F5F5F7;--linea:rgba(245,245,247,.12)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--fondo);color:var(--blanco);font-family:Geist,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{line-height:1.5;font-size:17px}
+a{color:inherit}
+.w{max-width:1120px;margin:0 auto;padding:0 28px}
+.lab{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gris)}
+h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.05}
+h2{font-size:clamp(34px,5vw,56px);margin:14px 0 22px}
+h3{font-size:22px;font-weight:600;letter-spacing:-.01em;margin-bottom:8px}
+p.lead{font-size:20px;max-width:720px;color:var(--blanco)}
+p.sub{color:var(--gris);max-width:720px}
+section{padding:110px 0;border-top:1px solid var(--linea)}
+.esquinas{display:flex;justify-content:space-between;padding:28px 0}
+.hero{position:relative;overflow:hidden;min-height:86vh;display:flex;flex-direction:column}
+.humo{position:absolute;inset:0;pointer-events:none}
+.humo i{position:absolute;border-radius:50%;background:var(--morado);filter:blur(120px);opacity:.55}
+.hero .w{position:relative;flex:1;display:flex;flex-direction:column;width:100%}
+.hero-c{flex:1;display:flex;flex-direction:column;justify-content:center;padding:40px 0 80px}
+.hero img.firma{width:min(520px,80vw);height:auto}
+.hero p.lead{margin-top:34px}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.tarj{background:var(--violeta);border:1px solid var(--linea);border-radius:20px;padding:28px}
+.dato{font-size:clamp(44px,6vw,72px);font-weight:600;letter-spacing:-.04em;line-height:1;color:var(--lima);margin-bottom:10px}
+ul.lista{list-style:none;display:grid;gap:12px}
+ul.lista li{display:flex;gap:14px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--linea)}
+.est{flex:none;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:5px 12px;margin-top:2px}
+.ok{background:var(--lima);color:var(--fondo)}
+.pend{border:1px solid var(--gris);color:var(--gris)}
+.swatch{border-radius:18px;padding:22px;min-height:190px;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid var(--linea)}
+.swatch b{font-weight:600;font-size:19px}
+.swatch span{font-size:14px;opacity:.8}
+.barra{display:flex;height:16px;border-radius:999px;overflow:hidden;margin-top:24px;border:1px solid var(--linea)}
+.fotos{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.fotos img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px;display:block}
+.fotos figure{display:grid;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--lima);color:var(--fondo);font-weight:600;text-decoration:none;padding:16px 26px;border-radius:999px;width:fit-content}
+.btn:hover{filter:brightness(1.08)}
+.nota{border-left:2px solid var(--lima);padding:4px 0 4px 18px;margin:26px 0 34px;max-width:720px}
+.paq{background:var(--violeta);border:1px solid var(--linea);border-radius:20px;padding:30px;display:flex;flex-direction:column;gap:16px}
+.paq .top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.paq h3{margin:0}
+.paq .q{font-size:14px;color:var(--gris);margin-bottom:4px}
+.paq ul{list-style:none;display:grid;gap:6px}
+.paq li::before{content:"— ";color:var(--gris)}
+.paq.top1{border-color:var(--lima)}
+.tag{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
+.t-si{background:var(--lima);color:var(--fondo)}
+.t-parcial{border:1px solid var(--lima);color:var(--lima)}
+.t-luego{border:1px solid var(--gris);color:var(--gris)}
+.t-no{border:1px solid var(--linea);color:var(--gris)}
+.prop{background:var(--morado);border-radius:24px;padding:44px;display:grid;gap:22px}
+.prop h2{margin:0}
+.prop ol{padding-left:22px;display:grid;gap:10px;max-width:760px}
+.ref a{text-decoration:none;border-bottom:1px solid var(--linea)}
+.ref a:hover{border-color:var(--lima)}
+footer{border-top:1px solid var(--linea);padding:40px 0 60px}
+footer .w{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer img{width:110px;height:auto}
+@media (max-width:640px){section{padding:80px 0}.prop{padding:30px}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="humo" aria-hidden="true"><i style="width:620px;height:620px;left:-160px;top:-120px"></i><i style="width:520px;height:520px;right:-140px;bottom:-160px;opacity:.4"></i></div>
+  <div class="w">
+    <div class="esquinas"><span class="lab">Marca · 2026</span><span class="lab">Quito · Ecuador</span></div>
+    <div class="hero-c">
+      <img class="firma" src="img/firma.svg" alt="Marlont">
+      <p class="lead">Hola Dani. Aquí está todo lo que ya tengo de mi marca, lo que me falta y qué parte de cada una de tus propuestas me sirve.</p>
+      <p class="nota" style="margin-bottom:0"><b>En una frase:</b> quiero cerrar la parte visual de mi marca y hacer fotos nuevas con mi imagen de hoy, para conseguir más y mejores bookings. Los archivos están al final.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section>
+  <div class="w">
+    <span class="lab">01 · Quién soy</span>
+    <h2>DJ y productor.<br>Nunca he vivido de otra cosa que no sea la música.</h2>
+    <div class="grid g3" style="margin-top:36px">
+      <div class="tarj"><div class="dato">Mola</div><p>Residente en Mola Rooftop, resto bar latino en Quito.</p></div>
+      <div class="tarj"><div class="dato">ROMO</div><p>Instructor en Romo DJ Academy.</p></div>
+      <div class="tarj"><div class="dato">20–35</div><p>Mi público: crossover. Me contratan clubs, discotecas, rooftops, bares y festivales.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="w">
+    <span class="lab">02 · El concepto</span>
+    <h2>El Rey.</h2>
+    <p class="lead">Creo que el DJ es el rey de la fiesta y que la pista habla por él. La edad no define el nivel: lo demuestro con el trabajo, no con discursos.</p>
+    <div class="grid g2" style="margin-top:40px">
+      <div class="tarj"><span class="lab">Valores</span><h3 style="margin-top:10px">Disciplina · Lealtad · Hambre · Respeto</h3></div>
+      <div class="tarj"><span class="lab">Lo que me diferencia</span><h3 style="margin-top:10px">Creo mis herramientas, edito mis versiones y soy parte de ROMO</h3></div>
+      <div class="tarj"><span class="lab">Percepción</span><h3 style="margin-top:10px">Cercano en el contenido, profesional en lo visual y en el trato</h3></div>
+      <div class="tarj"><span class="lab">Hacia dónde</span><h3 style="margin-top:10px">Más y mejores bookings: clubs más grandes, una residencia fuerte y festivales</h3><p class="sub" style="margin-top:10px">Por etapas: marca → DJ sets → ropa → mis canciones.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="w">
+    <span class="lab">03 · MXR</span>
+    <h2>Marlont soy yo.<br>MXR es lo que creo.</h2>
+    <p class="lead">MXR es mi sello: todo lo que fabrico con mis manos lleva ese nombre. Son dos marcas hermanas que comparten la misma paleta.</p>
+    <div class="grid g3" style="margin-top:36px">
+      <div class="tarj"><span class="lab">Producto</span><h3 style="margin-top:10px">MXR STEMS</h3><p class="sub">Mi app para separar canciones en stems. Vive en mxrstems.com.</p></div>
+      <div class="tarj"><span class="lab">Música</span><h3 style="margin-top:10px">Mis versiones</h3><p class="sub">Extended, intros y remixes que edito yo. Se nombran «Canción (MXR Versión)».</p></div>
+      <div class="tarj"><span class="lab">Herramientas</span><h3 style="margin-top:10px">Lo que construyo</h3><p class="sub">Apps y herramientas propias para mi trabajo como DJ.</p></div>
+    </div>
+    <div class="grid g2" style="margin-top:16px">
+      <div class="tarj"><span class="lab">Regla</span><h3 style="margin-top:10px">Cada pieza es de una sola marca: o la firma Marlont, o el logo MXR. Nunca los dos juntos.</h3></div>
+      <div class="tarj"><span class="lab">Regla</span><h3 style="margin-top:10px">Para nombrar a la otra se usa solo texto: «DJ y creador de MXR» o «Por Marlont».</h3></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="w">
+    <span class="lab">04 · Lo que ya tengo</span>
+    <h2>Hecho y por hacer.</h2>
+    <ul class="lista" style="margin-top:20px">
+      <li><span class="est ok">Hecho</span><div><b>Concepto y estrategia</b><p class="sub">Propósito, verdad central, arquetipo, valores, diferenciadores y público.</p></div></li>
+      <li><span class="est ok">Hecho</span><div><b>Voz y tono</b><p class="sub">Corto y directo en bio y presskit, cercano en redes.</p></div></li>
+      <li><span class="est ok">Hecho</span><div><b>Logo</b><p class="sub">Mi firma "Marlont", hecha a mano, en 4 colores.</p></div></li>
+      <li><span class="est ok">Hecho</span><div><b>Paleta, tipografía y elementos</b><p class="sub">Morado y lima sobre gris noche, Geist, humo suave, datos grandes y etiquetas de esquina.</p></div></li>
+      <li><span class="est ok">Hecho</span><div><b>Manual de marca v1.1</b><p class="sub">Lo armé yo. Esta página resume lo que tiene.</p></div></li>
+      <li><span class="est pend">Falta</span><div><b>Firma visual propia</b><p class="sub">Un objeto o detalle que sea solo mío y se vuelva reconocible.</p></div></li>
+      <li><span class="est pend">Falta</span><div><b>Fotos actuales</b><p class="sub">Con mi imagen de hoy: churos, sin gafas y sin gorra.</p></div></li>
+      <li><span class="est pend">Falta</span><div><b>Sistema aplicado</b><p class="sub">Que todo esto se vea profesional y consistente en flyers, redes y presskit.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="w">
+    <span class="lab">05 · Paleta</span>
+    <h2>Morado y lima.</h2>
+    <p class="sub">El lima es el complementario exacto de mi morado. Fondo gris noche, nunca negro puro. Proporción 60 · 30 · 10.</p>
+    <div class="grid g3" style="margin-top:36px;grid-template-columns:repeat(auto-fit,minmax(160px,1fr))">
+      <div class="swatch" style="background:#1C1C1E"><span>Fondo · 60 %</span><b>Gris noche</b><span>#1C1C1E</span></div>
+      <div class="swatch" style="background:#6A00FF"><span>Principal · 30 %</span><b>Morado Marlont</b><span>#6A00FF</span></div>
+      <div class="swatch" style="background:#1E0B45"><span>Tarjetas</span><b>Violeta noche</b><span>#1E0B45</span></div>
+      <div class="swatch" style="background:#95FF00;color:#1C1C1E"><span>Acento · 10 %</span><b>Verde lima</b><span>#95FF00</span></div>
+      <div class="swatch" style="background:#86868B;color:#1C1C1E"><span>Texto 2º</span><b>Gris Apple</b><span>#86868B</span></div>
+      <div class="swatch" style="background:#F5F5F7;color:#1C1C1E"><span>Texto y logo</span><b>Blanco</b><span>#F5F5F7</span></div>
+    </div>
+    <div class="barra"><i style="flex:60;background:#1C1C1E"></i><i style="flex:30;background:#6A00FF"></i><i style="flex:10;background:#95FF00"></i></div>
+    <div class="grid g3" style="margin-top:40px">
+      <div class="tarj"><span class="lab">Regla</span><h3 style="margin-top:10px">El morado es luz y superficie, nunca texto.</h3></div>
+      <div class="tarj"><span class="lab">Regla</span><h3 style="margin-top:10px">El lima es el acento: un dato o un botón por pantalla.</h3></div>
+      <div class="tarj"><span class="lab">Letra</span><h3 style="margin-top:10px">Geist, una sola familia. El nombre siempre va con la firma.</h3></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="w">
+    <span class="lab">06 · Fotos</span>
+    <h2>La dirección de foto que busco.</h2>
+    <p class="sub">Esto es lo que ya tengo, y va por donde quiero seguir: luz morada fuerte, fondos limpios, ángulos con actitud y la cabina en vivo con la gente.</p>
+    <p class="nota">Ojo: de estas fotos tomo la luz, los ángulos y la actitud. <b>El look de gafas y gorra ya no va:</b> la sesión nueva es con mis churos y sin esos accesorios.</p>
+    <div class="fotos" style="margin-top:36px">
+      <figure><img src="img/en-vivo-cabina.jpg" alt="Marlont de espaldas en cabina frente a la pista llena" loading="lazy"><figcaption class="lab">En vivo · la pista</figcaption></figure>
+      <figure><img src="img/contraluz-morado.jpg" alt="Retrato a contraluz con fondo morado" loading="lazy"><figcaption class="lab">Contraluz morado</figcaption></figure>
+      <figure><img src="img/desde-arriba-morado.jpg" alt="Retrato desde arriba con fondo morado" loading="lazy"><figcaption class="lab">Ángulo desde arriba</figcaption></figure>
+      <figure><img src="img/cortina-roja-azul.jpg" alt="Retrato con brazos cruzados frente a cortina con luz roja y azul" loading="lazy"><figcaption class="lab">Actitud · luz dividida</figcaption></figure>
+      <figure><img src="img/espalda-mxr.jpg" alt="Marlont de espaldas con chaqueta MXR" loading="lazy"><figcaption class="lab">De espaldas · MXR</figcaption></figure>
+      <figure><img src="img/sillon-fondo-negro.jpg" alt="Marlont sentado en sillón de cuero con fondo negro" loading="lazy"><figcaption class="lab">El trono · fondo negro</figcaption></figure>
+      <figure><img src="img/primer-plano.jpg" alt="Primer plano con audífonos" loading="lazy"><figcaption class="lab">Primer plano</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="ref">
+  <div class="w">
+    <span class="lab">07 · Referentes</span>
+    <h2>Lo que me inspira.</h2>
+    <div class="grid g2" style="margin-top:30px">
+      <div class="tarj" style="border-color:var(--lima)"><h3>Feid</h3><p class="sub">Mi mayor referente de marca. Tiene un universo propio y una imagen que se reconoce al instante. Su día a día es cercano y a cámara, y en los anuncios grandes sube la producción con formatos del celular (notas de voz, alarmas). Tomo la idea de construir un universo propio, no su look.</p></div>
+      <div class="tarj"><h3>Apple</h3><p class="sub">Limpio, pro y diferente. Una sola cosa protagonista y mucho aire.</p></div>
+      <div class="tarj"><h3><a href="https://www.behance.net/gallery/225375321/PRESSKIT-DIRI-DIRI-BEATS" target="_blank" rel="noopener">DIRI DIRI — presskit</a></h3><p class="sub">El que más me conecta: atmósfera de pista, duotono y números reales.</p></div>
+      <div class="tarj"><h3><a href="https://www.behance.net/gallery/188462291/Ruseart" target="_blank" rel="noopener">Ruseart</a></h3><p class="sub">El color como atmósfera, no como relleno. Etiquetas chicas ordenadas.</p></div>
+      <div class="tarj"><h3><a href="https://www.behance.net/gallery/180938363/Louyz" target="_blank" rel="noopener">Louyz</a></h3><p class="sub">Sobriedad y un símbolo simple que funciona solo.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="w">
+    <span class="lab">08 · Tus propuestas</span>
+    <h2>Qué me sirve de cada una.</h2>
+    <p class="sub">Revisé tus cinco paquetes. Como la estrategia ya la tengo, lo que más necesito es lo visual y las fotos.</p>
+    <div class="grid g2" style="margin-top:36px">
+
+      <div class="paq top1">
+        <div class="top"><h3>Identidad visual</h3><span class="tag t-si">Me sirve</span></div>
+        <div><p class="q">Lo que me sirve</p><ul><li>Refinar mi firma (no un logo nuevo) y sus variaciones</li><li>Sistema tipográfico y recursos gráficos</li><li>Guía de uso y aplicaciones</li><li>Ayudarme a definir mi objeto propio</li></ul></div>
+        <div><p class="q">Lo que ya tengo para arrancar</p><ul><li>Paleta, tipografía base, referentes y moodboard</li></ul></div>
+      </div>
+
+      <div class="paq top1">
+        <div class="top"><h3>Esencia</h3><span class="tag t-si">Me sirve</span></div>
+        <div><p class="q">Lo que me sirve</p><ul><li>Sesión con mi imagen actual: churos, sin gafas ni gorra</li><li>Dirección de styling y actitud (El Rey)</li><li>Fotos para presskit, redes y flyers</li></ul></div>
+        <div><p class="q">Locación</p><ul><li>Puedo conseguir buenos lugares para la sesión</li></ul></div>
+      </div>
+
+      <div class="paq">
+        <div class="top"><h3>Impulso</h3><span class="tag t-parcial">En parte</span></div>
+        <div><p class="q">Lo que me sirve</p><ul><li>El presskit (lo sumo al plan personalizado)</li><li>Highlights de Instagram</li></ul></div>
+        <div><p class="q">Lo que no necesito ahora</p><ul><li>La portada de EP: mis canciones vienen después</li></ul></div>
+      </div>
+
+      <div class="paq">
+        <div class="top"><h3>Intensivo</h3><span class="tag t-luego">Más adelante</span></div>
+        <div><p class="q">Para cuándo</p><ul><li>Cuando lance mis canciones (portadas y dirección del proyecto musical)</li></ul></div>
+      </div>
+
+      <div class="paq">
+        <div class="top"><h3>Branding</h3><span class="tag t-no">Ya lo tengo</span></div>
+        <div><p class="q">Por qué</p><ul><li>Propósito, valores, arquetipo, audiencia, diferenciadores y voz ya están definidos (secciones 01 y 02)</li><li>Me encantaría tu ojo para revisarlo, pero no necesito rehacerlo</li></ul></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="w">
+    <div class="prop">
+      <span class="lab" style="color:var(--blanco)">09 · Lo que te propongo</span>
+      <h2>Un plan personalizado.</h2>
+      <p class="lead">Ningún paquete me calza completo, así que te propongo armar uno con lo de Identidad visual y Esencia, más el presskit al final.</p>
+      <div class="grid g2">
+        <div><p class="q" style="color:var(--blanco);opacity:.75">Incluye</p><ul style="list-style:none;display:grid;gap:6px"><li>— Refinar mi firma y sus variaciones (no un logo desde cero)</li><li>— Sistema tipográfico, recursos gráficos y guía de uso</li><li>— Definir mi objeto o detalle propio</li><li>— Sesión de fotos con mi imagen de hoy y fotos editadas</li><li>— Presskit con las fotos nuevas</li></ul></div>
+        <div><p class="q" style="color:var(--blanco);opacity:.75">No hace falta</p><ul style="list-style:none;display:grid;gap:6px"><li>— Estrategia de marca (ya la tengo)</li><li>— Paleta desde cero (ya la tengo; si la quieres ajustar, adelante)</li><li>— Portadas (vienen con mis canciones)</li><li>— MXR STEMS (la app ya tiene su propio diseño)</li></ul></div>
+      </div>
+      <ol>
+        <li>¿Me puedes cotizar este plan?</li>
+        <li>¿El logo me lo entregas en vector (SVG o AI) y las plantillas editables?</li>
+        <li>¿Qué tipo de locación te sirve? Yo puedo conseguir buenos lugares.</li>
+        <li>¿Cómo quedaría el cronograma?</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="w">
+    <span class="lab">10 · Archivos</span>
+    <h2>Todo lo que necesitas, en Drive.</h2>
+    <p class="sub">Mi logo en SVG (blanco, gris noche, morado, lima y el original), el manual en PDF, la paleta y las 7 fotos de referencia en alta (en «06 — Fotos / A»).</p>
+    <a class="btn" href="https://drive.google.com/drive/folders/1cCUn1EyZ2J7XJKdi5aKydUgx11vEXH84" target="_blank" rel="noopener" style="margin-top:30px">Abrir la carpeta en Drive ↗</a>
+    <p class="sub" style="margin-top:22px">Si te falta algo (fuentes, fotos en RAW u otro formato del logo), dime y te lo paso.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="w">
+    <img src="img/firma.svg" alt="Marlont">
+    <span class="lab">Marca · 2026 · Quito</span>
+  </div>
+</footer>
+
+</body>
+</html>
